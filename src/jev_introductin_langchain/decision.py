@@ -6,13 +6,13 @@ from langchain_typesafe import TypeSafeClassifier
 
 load_dotenv()
 
-API_KEY_MODEL = os.getenv("TYPE_SAFE_AI","")
-TYPE_SAFE_URL = os.getenv("TYPESAFE_BASE_URL","")
+API_KEY_MODEL = os.getenv("API_KEY_MODEL","")
+TYPE_SAFE_URL = os.getenv("BASE_URL_MODEL","")
 
 classifier = TypeSafeClassifier(
     api_key=API_KEY_MODEL,
     base_url=TYPE_SAFE_URL,
-    model="tev1"
+    model="google/gemini-decision-2"
 )
 
 Questions = {
