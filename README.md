@@ -15,7 +15,7 @@ O objetivo aqui é aprender, na prática, como:
 ## Estrutura
 
 ```
-src/jev_introductin_langchain/
+src/jev_introduction_langchain/
 ├── router.py                # ModelRouterMiddleware: escolhe modelo barato vs poderoso
 ├── decision.py              # TypeSafeClassifier puro: decisão "urgente ou não?"
 ├── auto_mode_middleware.py  # AutoModeMiddleware: bloqueia tool call maliciosa
@@ -64,12 +64,12 @@ cp .env.example .env
 ## Executando
 
 ```bash
-uv run python -m jev_introductin_langchain.decision
-uv run python -m jev_introductin_langchain.router
-uv run python -m jev_introductin_langchain.auto_mode_middleware
+uv run python -m jev_introduction_langchain.decision
+uv run python -m jev_introduction_langchain.router
+uv run python -m jev_introduction_langchain.auto_mode_middleware
 ```
 
-> Cada arquivo também pode ser rodado direto (`python src/jev_introductin_langchain/router.py`), desde que o `.env` esteja na raiz.
+> Cada arquivo também pode ser rodado direto (`python src/jev_introduction_langchain/router.py`), desde que o `.env` esteja na raiz.
 
 ---
 
