@@ -42,6 +42,8 @@ def delete_node(title: str) -> str:
     return f"Note '{title}' deleted."
 
 
+
+#estamos usando o middleware AutoModeMiddleware para bloquear a execução de ferramentas com base em classificações de segurança.
 auto_mode = AutoModeMiddleware(tools=[delete_node], classifier=TypeSafeClassifier(
     api_key=API_KEY_MODEL,
     base_url=TYPE_SAFE_URL,
